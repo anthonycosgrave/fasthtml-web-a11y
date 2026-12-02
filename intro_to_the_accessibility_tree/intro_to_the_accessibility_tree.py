@@ -9,6 +9,7 @@
 # We know you know this already, but y'know, just in case.
 # =========================================================
 from fasthtml.common import *
+from fasthtml.pico import picolink
 
 app = FastHTML(hdrs=(picolink, 
                      Link(rel="stylesheet", href="site.css"), 

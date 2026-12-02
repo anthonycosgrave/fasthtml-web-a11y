@@ -1,0 +1,27 @@
+/* pico css rules to override for demo purposes only */
+.articles a:not([role="button"]) {
+    text-decoration: none;
+}
+
+.articles a:not([role="button"]):hover,
+.articles a:not([role="button"]):focus {
+    text-decoration: underline;
+}
+
+.articles a[href]:not([role="button"]):focus-visible {
+    outline: 3px solid #fff !important;
+    outline-offset: 6px !important;
+    box-shadow: none !important;
+    text-decoration: underline;
+}
+
+.visually-hidden {
+    border: 0;
+    clip-path: inset(50%);
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}

@@ -14,6 +14,7 @@ sys.path.append('..')
 from shared.components import create_header, create_footer
 
 from fasthtml.common import *
+from fasthtml.pico import picolink
 from fasthtml.svg import *
 
 app = FastHTML(hdrs=(picolink, 

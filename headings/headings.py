@@ -13,6 +13,7 @@ sys.path.append('..')
 from shared.components import create_header, create_footer
 
 from fasthtml.common import *
+from fasthtml.pico import picolink
 
 app = FastHTML(hdrs=(picolink, 
                      Link(rel="stylesheet", href="site.css"),
